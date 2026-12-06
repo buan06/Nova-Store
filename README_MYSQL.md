@@ -70,3 +70,7 @@ Mo PowerShell tai thu muc `DeTai32_MySQL`, sau do chay:
 .\run.ps1
 ```
 Script tu tim JAR trong Downloads, copy vao `lib`, bien dich va khoi dong Server. Neu Windows chan script, chay `Set-ExecutionPolicy -Scope Process Bypass` trong cua so PowerShell hien tai roi chay lai ` .\run.ps1`.
+
+## Báo cáo đồ án
+
+- Báo cáo LaTeX (Overleaf): [Xem báo cáo Nova Store](https://www.overleaf.com/project/6b145d56b0e7561057e7da87)
